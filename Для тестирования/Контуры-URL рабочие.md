@@ -39,6 +39,8 @@ http://tarenda.rw.org/
 
 Аналитика КБА
 http://tkba.rw.org:8000/profile ---тестовый контур
+
+http://192.168.15.120/main?auth_code=n6jD56KRLjXGKFmLlVCICtzxxycu8JBdKHuSOna2&client_id=KVgRhmv228g2pfN4HhJO  ----тестовый контур Планограммы
 filippova.elvina/39371684
 (СВ для теста и прода  savinova.alesya/14593791)
 
